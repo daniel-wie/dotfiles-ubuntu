@@ -7,7 +7,6 @@ libssl-dev
 network-manager
 nodejs
 npm
-pcmanfm
 pipewire
 pipewire-pulse
 pympress
