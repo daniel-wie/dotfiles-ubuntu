@@ -16,6 +16,7 @@ ripgrep
 starship
 stow
 teams-for-linux
+thunderbird
 tree
 wireplumber
 wl-clipboard

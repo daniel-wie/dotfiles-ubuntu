@@ -25,7 +25,7 @@ fi
 sudo tee /etc/apt/sources.list.d/mozilla.sources > /dev/null << EOF
 Types: deb
 URIs: https://packages.mozilla.org/apt
-Suites: mozilla
+Suites: mozilla thunderbird-deb
 Components: main
 Signed-By: /etc/apt/keyrings/packages.mozilla.org.asc
 EOF
