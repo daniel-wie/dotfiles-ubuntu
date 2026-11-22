@@ -2,7 +2,7 @@
 alias rs='rsync --progress'
 
 # ls aliases
-alias ll='ls -alF'
+alias ll='ls -alFh'
 alias la='ls -A'
 alias l='ls -CF'
 
@@ -16,3 +16,6 @@ alias squ='squeue -u $USER'
 
 # mount Z:
 alias mountz='sudo mount --verbose -t cifs -o vers=3.0,noauto,noexec,users,uid=dwieser,gid=users,sec=ntlmssp,credentials=/home/dwieser/.local/share/secrets.txt,iocharset=utf8,x-gvfs-show //file01.arc.local/Austausch/ /mnt/z'
+
+# mount R:
+alias mountr='sudo mount --verbose -t cifs -o vers=3.0,noauto,noexec,users,uid=dwieser,gid=users,sec=ntlmssp,credentials=/home/dwieser/.local/share/secrets.txt,iocharset=utf8,x-gvfs-show //file01.arc.local/EN/ /mnt/r'
