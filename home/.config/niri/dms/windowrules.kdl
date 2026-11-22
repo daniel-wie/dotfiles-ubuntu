@@ -1,7 +1,21 @@
 // DMS Window Rules - Managed by Dux Shell
 // Do not edit manually - changes may be overwritten
 
+// @id=dms_rule_0 @name=
 window-rule {
     match app-id="^com.mitchellh.ghostty$"
     default-column-width { proportion 0.33333; }
+}
+
+// @id=dms_rule_2 @name=
+window-rule {
+    match app-id="cloud-drive-ui"
+    open-floating false
+}
+
+// @id=wr_1794379719621687959 @name=pulseUI
+window-rule {
+    match app-id="^pulseUI$"
+    default-column-width { proportion 0.2; }
+    default-window-height { proportion 0.3; }
 }
