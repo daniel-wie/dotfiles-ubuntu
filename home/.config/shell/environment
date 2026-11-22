@@ -9,8 +9,8 @@ export XDG_CACHE_HOME="$HOME/.cache"
 export MANPAGER='nvim +Man!'
 
 # texlive
-export MANPATH="$MANPATH:$HOME/.local/texlive/2026/texmf-dist/doc/man"
-export INFOPATH="$INFOPATH:$HOME/.local/texlive/2026/texmf-dist/doc/info"
+export MANPATH="$MANPATH:/usr/local/texlive/2026/texmf-dist/doc/man"
+export INFOPATH="$INFOPATH:/usr/local/texlive/2026/texmf-dist/doc/info"
 
 # gurobi
 export GUROBI_HOME="$HOME/.local/gurobi1302/linux64"
