@@ -6,7 +6,7 @@ export XDG_STATE_HOME="$HOME/.local/state"
 export XDG_CACHE_HOME="$HOME/.cache"
 
 # Use neovim as manpager
-# export MANPAGER='nvim --clean +Man!'
+export MANPAGER='nvim +Man!'
 
 # texlive
 export MANPATH="$MANPATH:$HOME/.local/texlive/2026/texmf-dist/doc/man"
