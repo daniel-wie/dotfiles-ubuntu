@@ -19,3 +19,9 @@ window-rule {
     default-column-width { proportion 0.2; }
     default-window-height { proportion 0.3; }
 }
+
+// @id=dms-window-opaque @name=DMS Window Opaque
+window-rule {
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    opacity 1.00
+}
