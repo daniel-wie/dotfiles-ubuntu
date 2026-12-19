@@ -65,14 +65,14 @@ The required (build) dependencies are (`cargo`), `gtk4`, `libadwaita`,
 
 ## Maintenance and Updates
 
-### Repositories:
+### Repositories
 
 ```
 sudo apt update
 sudo apt upgrade
 ```
 
-### neovim
+### Neovim
 
 Run [`10_nvim.sh`](./packages/10_nvim.sh) from shell and `:lua vim.pack.update()` from
 `nvim`.
@@ -82,6 +82,10 @@ Run [`10_nvim.sh`](./packages/10_nvim.sh) from shell and `:lua vim.pack.update()
 Upgrade `Julia` itself using `juliaup up` and apps with
 `julia -e 'using Pkg; Pkg.Apps.update()'`.
 
-### uv
+### Uv
 
 `uv self update`
+
+### Pi
+
+`pi update`
