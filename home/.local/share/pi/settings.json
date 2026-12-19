@@ -1,7 +1,7 @@
 {
   "lastChangelogVersion": "1.10.0",
   "defaultProvider": "mistral",
-  "defaultModel": "mistral-large-4",
+  "defaultModel": "mistral-5-flash",
   "packages": [
     "https://github.com/ayghri/i-have-adhd",
     "npm:@dietrichgebert/ponytail"
