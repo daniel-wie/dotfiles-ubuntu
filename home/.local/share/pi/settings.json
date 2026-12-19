@@ -1,0 +1,13 @@
+{
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "mistral",
+  "defaultModel": "mistral-large-4",
+  "packages": [
+    "https://github.com/ayghri/i-have-adhd",
+    "npm:@dietrichgebert/ponytail"
+  ],
+  "hideThinkingBlock": true,
+  "modelThinkingLevels": {
+    "mistral/mistral-large-4": "medium"
+  }
+}
