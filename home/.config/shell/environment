@@ -5,8 +5,14 @@ export XDG_DATA_HOME="$HOME/.local/share"
 export XDG_STATE_HOME="$HOME/.local/state"
 export XDG_CACHE_HOME="$HOME/.cache"
 
-# Use neovim as manpager
+# Default programs
+# https://wiki.archlinux.org/title/Environment_variables#Default_programs
+export BROWSER="firefox"
+export VISUAL="nvim"
+export EDITOR=$VISUAL
+export READER="zathura"
 export MANPAGER='nvim +Man!'
+export SUSPEND_COMMAND="systemctl suspend"
 
 # texlive
 export MANPATH="$MANPATH:/usr/local/texlive/2026/texmf-dist/doc/man"
@@ -17,21 +23,10 @@ export GUROBI_HOME="$HOME/.local/gurobi1302/linux64"
 export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:$GUROBI_HOME/lib"
 export GRB_LICENSE_FILE="$XDG_DATA_HOME/gurobi.lic"
 
-# Default programs
-# https://wiki.archlinux.org/title/Environment_variables#Default_programs
-export BROWSER="firefox"
-export VISUAL="nvim"
-export EDITOR=$VISUAL
-export READER="zathura"
-
-export STARSHIP_CONFIG="$XDG_CONFIG_HOME/starship/config.toml"
-
-export SUSPEND_COMMAND="systemctl suspend"
-
 # PythonCall.jl
 export JULIA_CONDAPKG_BACKEND="Null"
 export JULIA_PYTHONCALL_EXE="@venv"
-export PI_CODING_AGENT_DIR="$XDG_DATA_HOME/pi"
 
-# ripgrep
+export PI_CODING_AGENT_DIR="$XDG_DATA_HOME/pi"
+export STARSHIP_CONFIG="$XDG_CONFIG_HOME/starship/config.toml"
 export RIPGREP_CONFIG_PATH="$XDG_CONFIG_HOME/ripgrep/.ripgreprc"
