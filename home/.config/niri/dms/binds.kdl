@@ -7,6 +7,7 @@ binds {
     // === Application Launchers ===
     Mod+T hotkey-overlay-title="Open Terminal" { spawn "ghostty"; }
     Mod+P hotkey-overlay-title="Passmenu" { spawn "passmenu"; }
+    Mod+Shift+P hotkey-overlay-title="Passmenu" { spawn "passmenu" "--type"; }
     Mod+Space hotkey-overlay-title="Application Launcher" {
         spawn "dms" "ipc" "call" "spotlight" "toggle";
     }
@@ -173,5 +174,4 @@ binds {
 
     // === System Controls ===
     Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
-    Mod+Shift+P { power-off-monitors; }
 }
