@@ -1,36 +1,22 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
 shopt -s nullglob globstar
 
-typeit=0
-if [[ $1 == "--type" ]]; then
-	typeit=1
-	shift
-fi
+dmenu="dms dmenu --no-custom --disable-history --prompt Passmenu"
 
-if [[ -n $WAYLAND_DISPLAY ]]; then
-	dmenu=wmenu
-	xdotool="ydotool type --file -"
-	[[ $XDG_CURRENT_DESKTOP == KDE ]] && xdotool="kwin-type"
-elif [[ -n $DISPLAY ]]; then
-	dmenu=dmenu
-	xdotool="xdotool type --clearmodifiers --file -"
-else
-	echo "Error: No Wayland or X11 display detected" >&2
-	exit 1
-fi
+export PASSWORD_STORE_DIR="$HOME/.local/share/pass"
+prefix=$PASSWORD_STORE_DIR
+password_files=("$prefix"/**/*.gpg)
+password_files=("${password_files[@]#"$prefix"/}")
+password_files=("${password_files[@]%.gpg}")
 
-prefix=${PASSWORD_STORE_DIR-~/.password-store}
-password_files=( "$prefix"/**/*.gpg )
-password_files=( "${password_files[@]#"$prefix"/}" )
-password_files=( "${password_files[@]%.gpg}" )
+((${#password_files[@]})) || exit 0
 
-password=$(printf '%s\n' "${password_files[@]}" | "$dmenu" "$@")
+entry=$(printf '%s\n' "${password_files[@]}" | $dmenu) || exit
 
-[[ -n $password ]] || exit
+[[ -n $entry ]] || exit 0
 
-if [[ $typeit -eq 0 ]]; then
-	pass show -c "$password" 2>/dev/null
-else
-	pass show "$password" | { IFS= read -r pass; printf %s "$pass"; } | $xdotool
-fi
+content=$(pass show "$entry") || exit
+password=${content%%$'\n'*}       # only read first line
+printf '%s' "$password" | wtype - # send to keyboard
