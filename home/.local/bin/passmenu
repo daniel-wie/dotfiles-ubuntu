@@ -15,6 +15,4 @@ entry=$(printf '%s\n' "${password_files[@]}" | $dmenu) || exit
 
 [[ -n $entry ]] || exit 0
 
-content=$(pass show "$entry") || exit
-password=${content%%$'\n'*}       # only read first line
-printf '%s' "$password" | wtype - # send to keyboard
+pass show -c "$entry" 2> /dev/null
